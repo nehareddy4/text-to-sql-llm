@@ -1,0 +1,51 @@
+===== greedy (temperature 0) =====
+ROMEO:
+What she will be the world to the common the field
+To the field of the father of the field.
+
+LADY ANNE:
+What thou wilt the world the world of the father of the country
+That the world of the country of
+
+===== temperature 0.5 =====
+ROMEO:
+Therefore the fortune of thee hand, and good father
+As with the been and the followers of the first.
+
+FRIAR LAURENCE:
+The mother, true, therefore the world for me with thee,
+When I can be the crown of
+
+===== temperature 1.0 =====
+ROMEO:
+Infect, pilies it out-fondess your scopers flesh,
+And birdle her dies to bed, young of good to my
+hand, wate dishes a done all atter Duke should in
+Thoral the while welcould gound be throw, like blood
+
+===== temperature 1.5 =====
+ROMEO:
+From if the noblence unfair by that.
+
+BRUTUS:
+Ricest me put
+Did four oother to't: If.
+Tell I, hetefver I war, girlo, forthine LeISBY:
+Let mes a thinking of Richard's fry gassonal follomagurm;
+By this 
+
+===== temp 1.0 + top-k 5 =====
+ROMEO:
+It is is a good all think of true;--was think it it which is a
+may banish offend's bear in thee, we with a such woman,
+We was now to have my face orden and my son,
+That the were of the countrail's sou
+
+===== temp 1.0 + top-p 0.9 =====
+ROMEO:
+Thou we soft of my tragour, and I speak all the
+Will be trother, when is that take I have
+That woose my life, as accook to thing,
+And death his friendends enough, were him my forgive
+To banish all wel
+
