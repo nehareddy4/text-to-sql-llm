@@ -13,7 +13,7 @@ from common.spider import load_split, get_schema, execute
 from common.prompting import build_messages
 
 # ---------------- Settings ----------------
-MAX_TOKENS = 1024       # drop examples longer than this (protects GPU memory later)
+MAX_TOKENS = 2048        # drop examples longer than this (protects GPU memory later)
 VAL_FRACTION = 0.05     # 5% becomes the "practice quiz" used during training
 OUT_DIR = "data/sft"    # inside data/, so Git ignores it
 random.seed(0)          # fixed seed -> the same split every time we run this
